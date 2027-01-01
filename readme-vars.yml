@@ -89,9 +89,8 @@ init_diagram: |
     init-migrations -> init-adduser
     init-os-end -> init-config
     init-config -> init-config-end
-    init-crontab-config -> init-config-end
     init-openssh-server-config -> init-config-end
-    init-config -> init-crontab-config
+    init-device-perms -> init-crontab-config
     init-mods-end -> init-custom-files
     init-adduser -> init-device-perms
     base -> init-envfile
@@ -101,6 +100,7 @@ init_diagram: |
     init-mods -> init-mods-package-install
     init-config -> init-openssh-server-config
     init-adduser -> init-os-end
+    init-crontab-config -> init-os-end
     init-device-perms -> init-os-end
     init-envfile -> init-os-end
     init-custom-files -> init-services
@@ -112,7 +112,7 @@ init_diagram: |
     svc-openssh-server -> legacy-services
   }
   Base Images: {
-    "baseimage-alpine:3.24"
+    "baseimage-alpine:3.25"
   }
   "openssh-server:latest" <- Base Images
 # changelog
