@@ -337,7 +337,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
-* **01.01.27:** - Rebase to Alpine 3.25.
+* **01.01.27:** - Rebase to Alpine 3.25, add support for MLDSA44-ED25519 keys.
 * **05.07.26:** - Rebase to Alpine 3.24.
 * **28.12.25:** - Rebase to Alpine 3.23.
 * **05.07.25:** - Rebase to Alpine 3.22.
